@@ -1,0 +1,17 @@
+{
+    "name": "Game.core",
+    "rootNamespace": "",
+    "references": [
+        "GUID:cfc66c9af137515459b9c5b8eebe630e",
+        "GUID:5eb3ebe71c78c6c428a4eda1e9083d3d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
